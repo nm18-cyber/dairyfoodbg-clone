@@ -8,3 +8,6 @@ node_modules/
 
 # Local server
 *.local
+
+# Cloudflare Pages deploy staging
+_deploy/
